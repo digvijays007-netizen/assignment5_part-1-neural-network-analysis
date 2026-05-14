@@ -1,0 +1,4 @@
+experiment,hidden_layers,learning_rate,batch_size,epochs,activation,train_accuracy,test_accuracy,test_log_loss
+E1 baseline,"(32,)",0.001,32,80,relu,0.9844,0.985,0.1824
+E2 deeper,"(64, 32)",0.001,32,80,relu,0.9844,0.985,0.0879
+E3 tanh lr,"(32,)",0.005,64,100,tanh,0.9844,0.985,0.0805
